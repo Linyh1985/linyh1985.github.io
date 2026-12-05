@@ -1,0 +1,1 @@
+import{J as e,Lt as t,Tt as n,Vt as r}from"./index-BMGD8T7c.js";function i(t){let r=n();r&&e(r.proxy,t)}function a(e){let n=r(!1);return t(e,e=>{e&&(n.value=e)},{immediate:!0}),e=>()=>n.value?e():null}export{i as n,a as t};
