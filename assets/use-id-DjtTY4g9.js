@@ -1,0 +1,1 @@
+import{Vt as e}from"./index-GB3ft3gg.js";var t=0;function n(){let{name:n=`unknown`}=e()?.type||{};return`${n}-${++t}`}export{n as t};
