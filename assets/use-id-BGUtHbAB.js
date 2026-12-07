@@ -1,1 +1,0 @@
-import{Tt as e}from"./index-DJoePVl5.js";var t=0;function n(){let{name:n=`unknown`}=e()?.type||{};return`${n}-${++t}`}export{n as t};
