@@ -1,1 +1,0 @@
-import{Ht as e}from"./index-Bu3Ss-q8.js";var t=0;function n(){let{name:n=`unknown`}=e()?.type||{};return`${n}-${++t}`}export{n as t};
